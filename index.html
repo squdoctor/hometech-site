@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HomeTech | هوم تك – Beyond The Quality</title>
+<meta name="description" content="HomeTech – air conditioners, large home appliances and kitchen products made for homes, hotels and projects in Oman and the Gulf.">
+<meta name="theme-color" content="#0B2347">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<meta property="og:title" content="HomeTech – Beyond The Quality">
+<meta property="og:description" content="Air conditioners, large appliances and kitchen products by HomeTech.">
+<meta property="og:image" content="assets/img/og.jpg">
+<link rel="preload" href="assets/fonts/readex-pro-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/readex-pro-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip">تخطَّ إلى المحتوى</a>
+<header class="top" id="top">
+  <div class="top-in">
+    <a class="brand" href="#/" aria-label="HomeTech">
+      <img class="brand-dark" src="assets/img/hometech.png" alt="HomeTech هوم تك" width="132" height="62">
+      <img class="brand-light" src="assets/img/hometech-white.png" alt="" width="132" height="62">
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#/products" data-t="nav.products">المنتجات</a>
+      <a href="#/business" data-t="nav.business">للشركات والمشاريع</a>
+      <a href="#/dealers" data-t="nav.dealers">كن موزعاً</a>
+      <a href="#/warranty" data-t="nav.warranty">الضمان والصيانة</a>
+      <a href="#/about" data-t="nav.about">عن هوم تك</a>
+    </nav>
+    <div class="tools">
+      <button class="icon-btn" id="searchBtn" aria-label="Search" data-t-aria="search.open">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+      </button>
+      <div class="langs" role="group" aria-label="Language">
+        <button data-lang="ar" lang="ar">عربي</button>
+        <button data-lang="en" lang="en">EN</button>
+        <button data-lang="zh" lang="zh">中文</button>
+      </div>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="search-layer" id="searchLayer" hidden>
+  <div class="search-box" role="dialog" aria-modal="true" aria-labelledby="searchLabel">
+    <label id="searchLabel" for="searchInput" data-t="search.label">ابحث باسم المنتج أو رقم الموديل</label>
+    <input id="searchInput" type="search" autocomplete="off" spellcheck="false">
+    <ul id="searchResults" class="search-results"></ul>
+    <button class="search-close" id="searchClose" data-t="search.close">إغلاق</button>
+  </div>
+</div>
+
+<main id="main" tabindex="-1"></main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <img src="assets/img/hometech-white.png" alt="HomeTech" width="140" height="66">
+      <p data-t="foot.line">علامة هوم تك للأجهزة المنزلية من الخنجر غاليري، سلطنة عُمان.</p>
+    </div>
+    <div class="foot-cols">
+      <div>
+        <h3 data-t="foot.products">المنتجات</h3>
+        <ul id="footFamilies"></ul>
+      </div>
+      <div>
+        <h3 data-t="foot.company">الشركة</h3>
+        <ul>
+          <li><a href="#/about" data-t="nav.about">عن هوم تك</a></li>
+          <li><a href="#/business" data-t="nav.business">للشركات والمشاريع</a></li>
+          <li><a href="#/dealers" data-t="nav.dealers">كن موزعاً</a></li>
+          <li><a href="#/warranty" data-t="nav.warranty">الضمان والصيانة</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 data-t="foot.contact">تواصل معنا</h3>
+        <ul class="contact-list">
+          <li><span data-t="c.sales">المبيعات والشركات</span> <a href="https://wa.me/96894457748" dir="ltr">+968 9445 7748</a></li>
+          <li><span data-t="c.ac">قسم التكييف والصيانة</span> <a href="https://wa.me/96877088174" dir="ltr">+968 7708 8174</a></li>
+          <li><span data-t="c.mail">البريد</span> <a href="mailto:admin@alkhanjargallery.com" dir="ltr">admin@alkhanjargallery.com</a></li>
+          <li><span data-t="c.office">المكتب الرئيسي</span> <span data-t="c.address">بركاء، مكتب 4، مبنى 3، طريق 33</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="foot-base">
+    <span>© <span id="year"></span> HomeTech · Al Khanjar Gallery</span>
+    <span class="tagline">Beyond The Quality</span>
+  </div>
+</footer>
+
+<script src="data/catalog.js"></script>
+<script src="assets/i18n.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
