@@ -136,12 +136,20 @@ for p in raw['products']:
         'i': pics,
     })
 
+COVER_HINT = {
+    'air-conditioners': r'inverter split', 'refrigerators': r'refrigerator and freezer|refrigerator \(', 'washing-machines': r'fully automatic',
+    'cookers-ovens': r'cooker and oven', 'tv-audio': r'qled', 'coffee-drinks': r'espresso coffee maker|coffee maker',
+    'food-preparation': r'stand mixer', 'cooking-appliances': r'air fryer', 'more-products': r'water cooler|ice maker',
+    'home-care': r'steam iron', 'personal-care': r'hair', 'dishwashers': r'dishwasher', 'kitchenware': r'.',
+}
 fams = []
 for slug_, grp, en, ar, zh, _ in FAMILIES:
     items = [p for p in products if p['f'] == slug_]
     if not items:
         continue
-    cover = next((p['i'][0] for p in items if p['i']), '')
+    pref = COVER_HINT.get(slug_)
+    cands = [p for p in items if p['i'] and pref and re.search(pref, p['n']['en'], re.I)] or [p for p in items if p['i']]
+    cover = cands[0]['i'][0] if cands else ''
     fams.append({'s': slug_, 'g': grp, 'n': {'en': en, 'ar': ar, 'zh': zh}, 'count': len(items), 'cover': cover})
 groups = [{'s': g, 'n': {'en': en, 'ar': ar, 'zh': zh}} for g, en, ar, zh in GROUPS]
 
